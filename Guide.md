@@ -40,4 +40,4 @@
 For all type of Flight Controls you need DTM and specify camera parameters. 
 Cutting the DTM to the smallest possible size (but still covering the expected area of results) **significantly** reduces the calculation time.
 
-In some type of errors _Error_log.txt_ file in the plugin's directory is created. Sending it to me will be very helpful.
+For some type of errors _Error_log.txt_ file in the plugin's directory is created. Sending it to me will be very helpful.
