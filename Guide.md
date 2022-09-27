@@ -112,6 +112,11 @@ A 3d preview of the designed flight is possible in the Qgis2threejs plugin. Whit
 
 ![obraz](https://user-images.githubusercontent.com/44444960/188001681-7b22425f-ab9e-4f07-b629-733baec5239e.png)
 
+
+#### **Litchi**
+For Litchi users [@pdfinn](https://github.com/pdfinn) has created a tool that can help convert the plugin outputs to Litchi mission: https://github.com/pdfinn/flightplan2litchimission
+
+
 ### Quality Control
 
 Once the flight is designed, you can do post-processing and see how well the images will cover the terrain and what is the real GSD.
